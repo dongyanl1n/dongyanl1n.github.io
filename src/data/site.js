@@ -12,7 +12,7 @@ export const profile = {
   affiliationText: "Fundamental AI Research (FAIR) team at Meta",
   affiliationUrl: "https://ai.meta.com/research/",
   location: "New York, USA",
-  email: "dongyanlin@meta.com",
+  email: "dongyan.lin@mail.mcgill.ca",
   photo: "/photo.jpg", // .content/assets/current_site_photo.JPG -> public/photo.jpg
   photoHover: "/ccn_2026.png", // shown on hover in place of `photo` (see Home.jsx)
   // NB: the bio prose lives as JSX in src/components/Home.jsx (so the inline
@@ -34,7 +34,7 @@ export const links = {
   linkedin: "https://linkedin.com/in/dongyanl1n",
   bluesky: "https://bsky.app/profile/dongyanl1n.bsky.social",
   metaProfile: "https://ai.meta.com/people/2023351861723323/dongyan-lin/",
-  email: "mailto:dongyanlin@meta.com",
+  email: "mailto:dongyan.lin@mail.mcgill.ca",
   // Twitter/X handle confirmed.
   twitter: "https://twitter.com/dongyanl1n",
   // CV from the current site (kept at repo root /uploads/cv.pdf, copied to public).
