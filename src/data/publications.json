@@ -5,6 +5,18 @@
   "note": "Authors are listed as they appear on Google Scholar (abbreviated). 'D Lin' / 'Dongyan Lin' should be bolded in display. Sorted newest first. Citation counts captured 2026-06-01 and will change over time.",
   "publications": [
     {
+      "title": "Predicting Sight and Sound for Audio-Visual Perception, World Modeling and Intuitive Physics",
+      "authors": "A Villar-Corrales, P Rust, O Tal, R Teotia, D Lin, J Li, M Luthra, Y Higuchi, J Shen, T Fizycki, CÉ Saint-James, S Parimi, B Kegl, E Dupoux, J Pino",
+      "venue": "arXiv preprint arXiv:2611.37579",
+      "year": 2026,
+      "type": "preprint",
+      "citations": 0,
+      "links": {
+        "arxiv": "https://arxiv.org/abs/2611.37579",
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=t_Xg9MIAAAAJ&citation_for_view=t_Xg9MIAAAAJ:0EnyYjriUFMC"
+      }
+    },
+    {
       "title": "GSLM2: Multi-Stream Speech Representation Learning and Generative Spoken Language Modeling",
       "authors": "Y Higuchi, T Fizycki, M Luthra, C\u00c9 Saint-James, A Syed, A Villar-Corrales, M Assran, N Ballas, J Shen, D Lin, P Rust, S Parimi, V Stark, A Allauzen, B Kegl, J Pino, E Dupoux",
       "venue": "arXiv preprint arXiv:2611.01143",
